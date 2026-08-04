@@ -1,6 +1,10 @@
 import NIClogo from "../assets/NIC.png"
 import Augurlogo from "../assets/Augur.png"
 import certificate from "../assets/Certificates/NIC Certificate.jpeg"
+
+import { motion } from "motion/react";
+import { internshipLeft, internshipRight } from "../lib/animations";
+
 function Internships() {
 
   const internships = [
@@ -24,53 +28,79 @@ function Internships() {
     }
   ]
 
-  return (
-    <section id="internships" className="py-24 bg-[#000000]">
+return (
+  <section id="internships" className="py-24 bg-[#000000]">
+    <div className="max-w-5xl mx-auto px-6">
 
-      <div className="max-w-5xl mx-auto px-6">
+      <motion.h2
+        className="text-3xl font-bold text-center mb-14 text-white"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.6 }}
+      >
+        INTERNSHIPS
+      </motion.h2>
 
-        <h2 className="text-3xl font-bold text-center mb-14 text-white">
-          INTERNSHIPS
-        </h2>
+      <div className="space-y-8">
 
-        <div className="space-y-8 mx-auto">
-
-          {internships.map((item) => (
-            <a
+        {internships.map((item, index) => (
+          <motion.a
+            key={item.company}
             href={item.certificate}
             target="_blank"
             rel="noopener noreferrer"
-            >
+            initial={{
+              opacity: 0,
+              x: index % 2 === 0 ? -80 : 80,
+            }}
+            whileInView={{
+              opacity: 1,
+              x: 0,
+            }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{
+              duration: 0.7,
+              ease: "easeOut",
+            }}
+            whileHover={{
+              y: -8,
+              scale: 1.02,
+            }}
+            className="block"
+          >
             <div
-              key={item.company}
               className="
-                bg-[#ffffff]
+                bg-white
                 border border-[#2A2A2A]
                 rounded-3xl
                 p-8
-                hover:-translate-y-1
                 hover:bg-[#cfcfcf]
                 transition-all duration-300
-                mb-9
               "
             >
 
               <div className="flex flex-col md:flex-row md:items-center gap-2">
-<span>
-                    <img src={item.logo} alt="Logo" className="w-26 h-16" />
+                <span>
+                  <img
+                    src={item.logo}
+                    alt="Logo"
+                    className="w-26 h-16"
+                  />
                 </span>
+
                 <div>
-                    <h3 className="text-2xl font-semibold text-black">
-                  {item.company}
-                </h3>
-                <h6 className="text-[#4b4b4b] leading-relaxed mb-2">
-                Hyderabad, Telangana, India
-            </h6>
+                  <h3 className="text-2xl font-semibold text-black">
+                    {item.company}
+                  </h3>
+
+                  <h6 className="text-[#4b4b4b] leading-relaxed mb-2">
+                    Hyderabad, Telangana, India
+                  </h6>
                 </div>
-                
               </div>
 
-              <p className="text-lg text-[#000000] mb-2">
+              <p className="text-lg text-black mb-2">
                 {item.role} | {item.months}
               </p>
 
@@ -79,16 +109,13 @@ function Internships() {
               </p>
 
             </div>
-            </a>
-
-          ))}
-
-        </div>
+          </motion.a>
+        ))}
 
       </div>
 
-    </section>
-  )
+    </div>
+  </section>
+)
 }
-
-export default Internships
+export default Internships;

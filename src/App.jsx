@@ -7,6 +7,9 @@ import Contact from "./components/Contact"
 import Internships from "./components/Internships"
 import Courses from "./components/Courses"
 
+import { motion } from "motion/react";
+import { fadeUp } from "./lib/animations";
+
 function App() {
   return (
     <>
@@ -21,13 +24,34 @@ function App() {
   <div className="relative z-10 bg-[#FAFAFA] text-[#0A0A0A] min-h-screen">
 
     <Navbar />
-    <Hero />
-    <About />
-    <Skills />
-    <Projects />
-    <Internships />
-    <Courses />
-    <Contact />
+
+    <motion.section {...fadeUp}>
+      <Hero />
+    </motion.section>
+
+    <motion.section {...fadeUp}>
+      <About />
+    </motion.section>
+
+    <motion.section {...fadeUp}>
+      <Skills />
+    </motion.section>
+
+    <motion.section {...fadeUp}>
+      <Projects />
+    </motion.section>
+
+    <motion.section {...fadeUp}>
+      <Internships />
+    </motion.section>
+
+    <motion.section {...fadeUp}>
+      <Courses />
+    </motion.section>
+
+    <motion.section {...fadeUp}>
+      <Contact />
+    </motion.section>
 
   </div>
 </>

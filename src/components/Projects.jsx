@@ -1,3 +1,6 @@
+import { motion } from "motion/react";
+import { projectContainer, projectCard } from "../lib/animations";
+
 function Projects() {
   const projects = [
     {
@@ -37,15 +40,39 @@ function Projects() {
     <section id="projects" className="py-24">
       <div className="max-w-6xl mx-auto px-6">
 
-        <h2 className="text-3xl font-bold text-black mb-12 text-center">PROJECTS</h2>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <motion.h2
+  className="text-3xl font-bold text-black mb-12 text-center"
+  initial={{ opacity: 0, y: 30 }}
+  whileInView={{ opacity: 1, y: 0 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.6 }}
+>
+  PROJECTS
+</motion.h2>
 
+<motion.div
+  className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+  variants={projectContainer}
+  initial="hidden"
+  whileInView="show"
+  viewport={{ once: true, amount: 0.2 }}
+>
   {projects.map((project) => (
-    <a
+    <motion.a
       key={project.title}
       href={project.link}
       target="_blank"
       rel="noopener noreferrer"
+      variants={projectCard}
+      whileHover={{
+        y: -10,
+        scale: 1.04,
+      }}
+      transition={{
+        type: "spring",
+        stiffness: 250,
+        damping: 18,
+      }}
       className="group"
     >
       <div
@@ -56,13 +83,11 @@ function Projects() {
           rounded-xl
           bg-black
           transition-all duration-300
-          hover:scale-105
           hover:border-blue-500
           hover:shadow-2xl
           hover:shadow-blue-500/20
         "
       >
-
         <h3 className="text-xl font-semibold mb-4 text-white text-center">
           {project.title}
         </h3>
@@ -81,12 +106,10 @@ function Projects() {
             </span>
           ))}
         </div>
-
       </div>
-    </a>
+    </motion.a>
   ))}
-
-</div>
+</motion.div>
       </div>     
     </section>
   )

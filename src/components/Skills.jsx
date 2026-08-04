@@ -1,3 +1,5 @@
+import { motion } from "motion/react";
+import { staggerContainer, flipCard } from "../lib/animations";
 function Skills() {
   const skills = [
   {
@@ -38,37 +40,61 @@ function Skills() {
   }
 ]
 
+
+
   return (
-    <section id="skills" className="py-24 bg-[#000000]">
+    <section id="skills" className="py-24 bg-black">
       <div className="max-w-6xl mx-auto px-6">
 
-        <h2 className="text-3xl font-bold text-white mb-12 text-center">
+        <motion.h2
+          className="text-3xl font-bold text-white mb-12 text-center"
+          initial={{ opacity: 0, y: 40 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.6 }}
+        >
           SKILLS
-        </h2>
+        </motion.h2>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <motion.div
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
+          variants={staggerContainer}
+          initial="hidden"
+          whileInView="show"
+          viewport={{ once: true, amount: 0.2 }}
+          style={{ perspective: 1200 }}
+        >
           {skills.map((skill) => (
-            <div
+            <motion.div
               key={skill.title}
-              className="p-6 border border-gray-800 rounded-xl hover:border-blue-500 transition"
+              variants={flipCard}
+              transition={{
+                type: "spring",
+                stiffness: 200,
+                damping: 18,
+              }}
+              style={{
+                transformStyle: "preserve-3d",
+              }}
+              className="p-6 border border-gray-800 rounded-xl bg-[#111] hover:border-blue-500 cursor-pointer"
             >
               <h3 className="text-xl font-semibold mb-4 text-white">
                 {skill.title}
               </h3>
 
-              <ul className="text-gray-400 space-y-2">
+              <ul className="space-y-2 text-gray-400">
                 {skill.items.map((item) => (
                   <li key={item}>• {item}</li>
                 ))}
               </ul>
 
-            </div>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
 
       </div>
     </section>
-  )
+  );
 }
 
-export default Skills
+export default Skills;

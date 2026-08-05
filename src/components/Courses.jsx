@@ -86,49 +86,64 @@ return (
         viewport={{ once: true, amount: 0.2 }}
         style={{ perspective: 1200 }}
       >
-        {courses.map((course) => (
-          <motion.a
-            key={course.title}
-            href={course.certificate_url}
-            target="_blank"
-            rel="noopener noreferrer"
-            variants={flipCard}
-            className="block"
-            style={{ transformStyle: "preserve-3d" }}
-          >
-            <div
-              className="
-                bg-black
-                border border-[#2A2A2A]
-                rounded-3xl
-                p-6
-                hover:border-blue-300
-                transition
-              "
-            >
-              <div className="flex items-center gap-4 mb-5">
+        {courses.map((course, index) => (
+  <motion.a
+    key={course.title}
+    href={course.certificate_url}
+    target="_blank"
+    rel="noopener noreferrer"
+    initial={{
+      opacity: 0,
+      rotateY: -90,
+      scale: 0.9,
+    }}
+    whileInView={{
+      opacity: 1,
+      rotateY: 0,
+      scale: 1,
+    }}
+    viewport={{ once: true, amount: 0.2 }}
+    transition={{
+      duration: 0.8,
+      delay: index * 0.18, // Increase to 0.25 for slower sequential flip
+      ease: "easeOut",
+    }}
+    style={{
+      transformStyle: "preserve-3d",
+      perspective: 1200,
+    }}
+    className="block"
+  >
+    <div
+      className="
+        bg-black
+        border border-[#2A2A2A]
+        rounded-3xl
+        p-6
+        hover:border-blue-300
+        transition
+      "
+    >
+      <div className="flex items-center gap-4 mb-5">
+        <img
+          src={course.logo}
+          alt={course.platform}
+          className="w-12 h-12 object-contain bg-white rounded-xl p-2"
+        />
 
-                <img
-                  src={course.logo}
-                  alt={course.platform}
-                  className="w-12 h-12 object-contain bg-white rounded-xl p-2"
-                />
+        <div>
+          <h3 className="text-xl font-semibold text-white">
+            {course.title}
+          </h3>
 
-                <div>
-                  <h3 className="text-xl font-semibold text-white">
-                    {course.title}
-                  </h3>
-
-                  <p className="text-[#A3A3A3]">
-                    {course.platform}
-                  </p>
-                </div>
-
-              </div>
-
-            </div>
-          </motion.a>
-        ))}
+          <p className="text-[#A3A3A3]">
+            {course.platform}
+          </p>
+        </div>
+      </div>
+    </div>
+  </motion.a>
+))}
       </motion.div>
 
     </div>

@@ -32,7 +32,7 @@ function Skills() {
   },
   {
     title: "Developer Tools",
-    items: ["Git","GitHub","VS Code","Jupyter Notebook","Google Colab","Postman","pgAdmin","Tableau"]
+    items: ["Pipedream","pgAdmin","Postman","Tableau","Git","GitHub","VS Code","Jupyter Notebook","Google Colab",]
   },
   {
     title: "Web & Data Processing",

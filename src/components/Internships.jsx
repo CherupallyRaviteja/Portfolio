@@ -9,15 +9,6 @@ function Internships() {
 
   const internships = [
     {
-      company: "National Informatics Centre (NIC)",
-      role: "AI/ML Intern",
-      duration: "4 Months",
-      months: "Nov 2025 - Feb 2026",
-      desc: "Developed an Agentic Hybrid RAG System using Python, NLP, OCR, PostgreSQL, and LLMs. Implemented hybrid retrieval, semantic search, embedding generation, and context-aware response generation. Integrated scalable document processing and vector storage pipelines for intelligent document querying.",
-      certificate :certificate,
-      logo : NIClogo
-    },
-    {
       company: "Aguru Cyber X",
       role: "AI/ML Intern",
       duration: "1 Month",
@@ -25,7 +16,16 @@ function Internships() {
       desc: "Developed AI-powered applications using Python, FastAPI, and REST APIs for real-world use cases. Built and integrated Generative AI solutions using LLMs for intelligent query processing. Implemented RAG pipelines with document processing, embeddings, and semantic search. Designed and tested backend APIs, integrating AI models with frontend applications. ",
       certificate :certificate,
       logo : Augurlogo
-    }
+    },
+   {
+      company: "National Informatics Centre (NIC)",
+      role: "AI/ML Intern",
+      duration: "4 Months",
+      months: "Nov 2025 - Feb 2026",
+      desc: "Developed an Agentic Hybrid RAG System using Python, NLP, OCR, PostgreSQL, and LLMs. Implemented hybrid retrieval, semantic search, embedding generation, and context-aware response generation. Integrated scalable document processing and vector storage pipelines for intelligent document querying.",
+      certificate :certificate,
+      logo : NIClogo
+    } 
   ]
 
 return (
@@ -39,7 +39,7 @@ return (
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        INTERNSHIPS
+        WORK EXPERIENCE
       </motion.h2>
 
       <div className="space-y-8">

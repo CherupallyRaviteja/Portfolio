@@ -62,7 +62,7 @@ function Skills() {
 },
 {
   title: "Cloud & DevOps",
-  items: ["AWS", "Docker", "Git", "GitHub", "Git Bash"]
+  items: ["AWS", "Docker", "GitHub", "Git Bash"]
 },
 {
   title: "AI Development & Monitoring Tools",

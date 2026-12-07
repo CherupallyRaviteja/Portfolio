@@ -13,8 +13,8 @@ function Courses() {
 
   const courses = [
     {
-      title: "Ultimate AWS Certified Solutions Architect Associate 2027 - (Currently Learning)",
-      platform: "UDEMY",
+      title: "Ultimate AWS Certified Solutions Architect Associate 2027",
+      platform: "Udemy (Currently Learning)",
       logo :  udemy,
       certificate_url : ""
 

@@ -2,42 +2,79 @@ import { motion } from "motion/react";
 import { staggerContainer, flipCard } from "../lib/animations";
 function Skills() {
   const skills = [
-  {
-    title: "Programming Languages",
-    items: ["Python", "Java", "C Language", "R Language"]
-  },
-  {
-    title: "AI & Machine Learning",
-    items: ["Machine Learning","NLP","Generative AI","RAG","Agentic AI","Prompt Engineering"]
-  },
-  {
-    title: "Frameworks & APIs",
-    items: ["FastAPI","Flask","LangChain","REST APIs"]
-  },
-  {
-    title: "AI/ML Libraries",
-    items: ["Pandas","NumPy","Scikit-learn","NLTK","Sentence Transformers","Hugging Face Transformers"]
-  },
-  {
-    title: "LLMs & AI Tools",
-    items: ["Gemini API","Groq API","Ollama"]
-  },
-  {
-    title: "Databases & Vector Search",
-    items: ["MySQL","PostgreSQL","pgvector","FAISS"]
-  },
-  {
-    title: "Frontend",
-    items: ["React","HTML5","CSS3","JavaScript","Bootstrap CSS","Tailwind CSS"]
-  },
-  {
-    title: "Developer Tools",
-    items: ["Pipedream","pgAdmin","Postman","Tableau","Git","GitHub","VS Code","Jupyter Notebook","Google Colab",]
-  },
-  {
-    title: "Web & Data Processing",
-    items: ["Beautiful Soup","Requests","JSON","PDF Processing"]
-  }
+ {
+  title: "Programming Languages",
+  items: ["Python", "Java", "JavaScript", "C Language", "Ruby"]
+},
+{
+  title: "AI & Machine Learning",
+  items: [
+    "Machine Learning",
+    "Natural Language Processing",
+    "Generative AI",
+    "Retrieval-Augmented Generation",
+    "Agentic AI",
+    "AI Agents",
+    "Prompt Engineering",
+    "Large Language Models",
+    "LLM Evaluation"
+  ]
+},
+{
+  title: "Frameworks & Libraries",
+  items: [
+    "FastAPI",
+    "Flask",
+    "LangChain",
+    "LangGraph",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "NLTK",
+    "PyTorch"
+  ]
+},
+{
+  title: "LLMs & AI Technologies",
+  items: ["Google Gemini API", "Groq API", "Ollama"]
+},
+{
+  title: "Databases & Vector Search",
+  items: [
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "pgvector",
+    "FAISS",
+    "Neo4j"
+  ]
+},
+{
+  title: "Frontend & Web Technologies",
+  items: [
+    "React",
+    "REST APIs",
+    "HTML5",
+    "CSS3",
+    "Tailwind CSS",
+    "Bootstrap"
+  ]
+},
+{
+  title: "Cloud & DevOps",
+  items: ["AWS", "Docker", "Git", "GitHub", "Git Bash"]
+},
+{
+  title: "AI Development & Monitoring Tools",
+  items: [
+    "LangSmith",
+    "Pipedream",
+    "Google Colab",
+    "Tableau",
+    "ChatGPT",
+    "Claude"
+  ]
+}
 ]
 
 

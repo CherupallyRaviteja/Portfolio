@@ -12,6 +12,13 @@ import { flipCard, staggerContainer } from "../lib/animations";
 function Courses() {
 
   const courses = [
+    {
+      title: "Ultimate AWS Certified Solutions Architect Associate 2027 - (Currently Learning)",
+      platform: "UDEMY",
+      logo :  udemy,
+      certificate_url : ""
+
+    },
      {
       title: "Prompt Design in Vertex AI",
       platform: "Google Cloud",

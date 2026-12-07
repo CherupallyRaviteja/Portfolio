@@ -3,19 +3,56 @@ import { projectContainer, projectCard } from "../lib/animations";
 
 function Projects() {
   const projects = [
-    {
-      title: "Agentic Hybrid RAG System",
-      desc: "Built a Retrieval-Augmented Generation (RAG) system that allows users to upload Word documents, PDFs or OCR data and query them using natural language. The system processes documents, splits them into chunks, retrieves relevant sections, and generates accurate responses with document name and page references. The solution improves information retrieval by combining vector search with language models to provide context-aware answers",
-      tech: ["Python","LangChain","Ollama","Vector Database","Sentence Transformers","PyPDF","PaddleOCR","PostgreSQL"],
-      link : "https://github.com/CherupallyRaviteja/AHRAGS"
-    },
- 
-    {
-      title: "AI-Powered E-commerce Chatbot ",
-      desc: "Developed an AI-powered e-commerce assistant capable of answering product-related queries using structured product data and PDF documentation. Designed a planner-based architecture to route user queries between product search and document retrieval tools. Implemented dynamic product filtering, conversational memory, and REST APIs for seamless frontend-backend communication.",
-      tech: ["Python", "FastAPI", "React", "PostgreSQL", "Gemini API", "Groq", "LangChain", "JSON"],
-      link : "https://github.com/CherupallyRaviteja/ECommerce-Website-Chatbot"
-    },
+   {
+  title: "Hierarchical Hybrid RAG System",
+  desc: "Developed a hierarchical Retrieval-Augmented Generation (RAG) application using document-level and chunk-level retrieval to identify relevant information from uploaded PDF documents. Implemented summary-based document selection followed by hybrid semantic and keyword retrieval, with cross-encoder reranking for improved relevance. Integrated Gemini embeddings and Groq LLMs to generate context-grounded responses with document and page references. Evaluated the system across 50 test queries, achieving 92% answer accuracy, 94% Hit Rate, and 92% Recall.",
+  tech: [
+    "Python",
+    "FastAPI",
+    "React",
+    "PostgreSQL",
+    "pgvector",
+    "Gemini API",
+    "Groq API",
+    "LangChain",
+    "Sentence Transformers"
+  ],
+  link: "https://github.com/CherupallyRaviteja/Hierarchical_Hybrid_RAG"
+},
+{
+  title: "Hospital Receptionist Voice Agent",
+  desc: "Developed an AI-powered voice assistant to automate hospital appointment booking, cancellation, updating, and searching through natural voice interactions. Integrated Silero VAD and Faster-Whisper for voice activity detection and speech-to-text transcription. Implemented LLM-based intent classification, information extraction, and tool calling using Groq API to execute appointment management operations. Integrated MongoDB for persistent data storage and Piper TTS for offline speech generation, achieving an average response generation latency of 1.24 seconds.",
+  tech: [
+    "Python",
+    "FastAPI",
+    "Faster-Whisper",
+    "Silero VAD",
+    "Groq API",
+    "MongoDB",
+    "Docker",
+    "Piper TTS",
+    "Tool Calling",
+    "LangSmith"
+  ],
+  link: "https://github.com/CherupallyRaviteja/Hospital_Receptionist"
+},
+{
+  title: "AI-Powered E-commerce Assistant",
+  desc: "Built an LLM-powered e-commerce assistant capable of handling natural-language queries related to product information, customer data, shopping cart operations, orders, and website policies. Designed a planner-based workflow to classify incoming queries into four categories and route them to appropriate processing flows. Implemented dynamic product filtering and conversational memory to support context-aware, multi-turn interactions. Deployed the FastAPI backend on Render and React frontend on Vercel.",
+  tech: [
+    "Python",
+    "FastAPI",
+    "React",
+    "PostgreSQL",
+    "LangChain",
+    "Gemini API",
+    "Groq API",
+    "REST APIs",
+    "Render",
+    "Vercel"
+  ],
+  link: "https://github.com/CherupallyRaviteja/ECommerce-Website-Chatbot"
+},
     {
       title: "AI Trip Planner",
       desc: "Built an AI travel assistant that generates personalized itineraries based on destination, budget, duration, and user preferences. Implemented memory-based conversations to retain user preferences and provide contextual travel recommendations. Integrated real-time weather information and external APIs to enhance itinerary planning. Developed a responsive React frontend and deployed the application using Vercel and Render. ",

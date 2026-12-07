@@ -13,7 +13,7 @@ function Internships() {
       role: "AI/ML Intern",
       duration: "1 Month",
       months: "June 2026 - July 2026",
-      desc: "Developed AI-powered applications using Python, FastAPI, and REST APIs for real-world use cases. Built and integrated Generative AI solutions using LLMs for intelligent query processing. Implemented RAG pipelines with document processing, embeddings, and semantic search. Designed and tested backend APIs, integrating AI models with frontend applications. ",
+      desc: "Built 2 end-to-end Generative AI applications using Python, FastAPI, React, and LLMs, integrating intelligent query processing, automated data retrieval, and context-aware response generation. Designed an E-commerce assistant that classifies natural-language queries into four categories: product data, customer data, policy data, and general user queries. Established category-based routing and tool calling to retrieve relevant information from a structured JSON database, leveraging Gemini 2.5 Flash to generate context-aware responses. Developed an AI-powered Trip Planner that uses Gemini 2.5 Flash to generate personalized travel itineraries based on destination, budget, trip duration, and user preferences. Integrated OpenWeather and Pexels APIs to incorporate real-time weather information and destination imagery into travel recommendations.",
       certificate :certificate,
       logo : Augurlogo
     },
@@ -22,7 +22,7 @@ function Internships() {
       role: "AI/ML Intern",
       duration: "4 Months",
       months: "Nov 2025 - Feb 2026",
-      desc: "Developed an Agentic Hybrid RAG System using Python, NLP, OCR, PostgreSQL, and LLMs. Implemented hybrid retrieval, semantic search, embedding generation, and context-aware response generation. Integrated scalable document processing and vector storage pipelines for intelligent document querying.",
+      desc: "Worked on an Offline Agentic Hybrid RAG system supporting PDF, DOCX, and OCR-based document ingestion for intelligent querying of unstructured data using Python, PostgreSQL, NLP, and Ollama (Gemma 2B). Redesigned the retrieval pipeline into a 3-stage retrieval architecture combining document-level selection, hybrid retrieval (vector search + keyword search), and cross-encoder reranking to improve retrieval relevance. Reduced response latency by approximately 42% through a two-stage hierarchical retrieval strategy. Evaluated retrieval performance, achieving 92% Hit Rate, and 90% Recall across the test dataset.",
       certificate :certificate,
       logo : NIClogo
     } 
